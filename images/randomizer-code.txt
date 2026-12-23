@@ -1,0 +1,69 @@
+// AI-assisted: expanded random discovery and synchronized responsive sprite paths.
+let randomButton = document.querySelector("#random-button");
+let randomName = document.querySelector("#random-name");
+let randomImage = document.querySelector("#random-image");
+
+let pokemon = [
+    "Bulbasaur",
+    "Charmander",
+    "Squirtle",
+    "Blastoise",
+    "Pikachu",
+    "Gengar",
+    "Snorlax",
+    "Dragonite",
+    "Cyndaquil",
+    "Ampharos",
+    "Espeon",
+    "Umbreon",
+    "Tyranitar",
+    "Treecko",
+    "Torchic",
+    "Mudkip",
+    "Gardevoir",
+    "Metagross",
+    "Turtwig",
+    "Piplup",
+    "Lucario",
+    "Garchomp",
+    "Rotom",
+    "Snivy",
+    "Oshawott",
+    "Zoroark",
+    "Chandelure",
+    "Hydreigon",
+    "Froakie",
+    "Greninja",
+    "Sylveon",
+    "Noivern",
+    "Rowlet",
+    "Decidueye",
+    "Mimikyu",
+    "Grookey",
+    "Corviknight",
+    "Dragapult",
+    "Sprigatito",
+    "Ceruledge"
+];
+
+let previousIndex = 0;
+
+function randomPokemon() {
+    let index = Math.floor(Math.random() * pokemon.length);
+    while (index === previousIndex) {
+        index = Math.floor(Math.random() * pokemon.length);
+    }
+    previousIndex = index;
+
+    let name = pokemon[index];
+    let file = "images/" + name.toLowerCase();
+
+    randomImage.src = file + ".png";
+    randomImage.srcset = file + ".png 1x, " + file + "-2x.png 2x";
+    randomImage.alt = name;
+    randomName.innerText = name;
+}
+
+if (randomButton && randomName && randomImage) {
+    randomButton.addEventListener("click", randomPokemon);
+}

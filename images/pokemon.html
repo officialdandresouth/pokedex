@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>National Pokédex</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <a class="brand" href="index.html">POKÉDEX / 001</a>
+
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="pokemon.html">National Dex</a></li>
+                <li><a href="legendary.html">Legendaries</a></li>
+            </ul>
+
+            <button id="color-mode" type="button" aria-label="Change color theme">
+                <img src="images/groudon.jpg"
+                width="50" height="50"
+                 alt="">
+                <span>Click me!</span>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="intro">
+            <h1>National Pokédex</h1>
+            <p>Discover Pokémon from across all nine generations.</p>
+            <a href="#directory">View Pokémon Directory</a>
+        </section>
+
+       <section class="card" id="random-discovery">
+
+           <h2>Random Discovery</h2>
+
+           <img id="random-image"
+                src="images/bulbasaur.png"
+                srcset="images/bulbasaur.png 1x, images/bulbasaur-2x.png 2x"
+                width="192" height="192"
+                alt="Bulbasaur">
+
+           <h2 id="random-name" aria-live="polite">Bulbasaur</h2>
+
+           <button id="random-button" type="button">Random Pokémon</button>
+
+       </section>
+
+        <!-- AI-assisted: corrected grid nesting and responsive sprite paths. -->
+        <h2 id="directory-title">Pokémon Directory</h2>
+
+        <section class="pokemon-grid" id="directory" aria-labelledby="directory-title">
+
+            <article class="card">
+                <img src="images/bulbasaur.png"
+                     srcset="images/bulbasaur.png 1x, images/bulbasaur-2x.png 2x"
+                     width="150" height="150" alt="Bulbasaur">
+                <p class="eyebrow">#001</p>
+                <h2>Bulbasaur</h2>
+                <p class="type grass">Grass / Poison</p>
+                <p>Carries a plant bulb on its back.</p>
+            </article>
+
+            <article class="card">
+                <img src="images/charmander.png"
+                     srcset="images/charmander.png 1x, images/charmander-2x.png 2x"
+                     width="150" height="150" alt="Charmander">
+                <p class="eyebrow">#004</p>
+                <h2>Charmander</h2>
+                <p class="type fire">Fire</p>
+                <p>Has a burning flame at the end of its tail.</p>
+            </article>
+
+            <article class="card">
+                <img src="images/squirtle.png"
+                     srcset="images/squirtle.png 1x, images/squirtle-2x.png 2x"
+                     width="150" height="150" alt="Squirtle">
+                <p class="eyebrow">#007</p>
+                <h2>Squirtle</h2>
+                <p class="type water">Water</p>
+                <p>Uses its shell for protection.</p>
+            </article>
+
+            <article class="card">
+                <img src="images/blastoise.png"
+                     srcset="images/blastoise.png 1x, images/blastoise-2x.png 2x"
+                     width="150" height="150" alt="Blastoise">
+                <p class="eyebrow">#009</p>
+                <h2>Blastoise</h2>
+                <p class="type water">Water</p>
+                <p>Fires powerful blasts from its water cannons.</p>
+            </article>
+
+            <article class="card">
+                <img src="images/pikachu.png"
+                     srcset="images/pikachu.png 1x, images/pikachu-2x.png 2x"
+                     width="150" height="150" alt="Pikachu">
+                <p class="eyebrow">#025</p>
+                <h2>Pikachu</h2>
+                <p class="type electric">Electric</p>
+                <p>Stores electricity in its cheeks.</p>
+            </article>
+
+            <article class="card">
+                <img src="images/gengar.png"
+                     srcset="images/gengar.png 1x, images/gengar-2x.png 2x"
+                     width="150" height="150" alt="Gengar">
+                <p class="eyebrow">#094</p>
+                <h2>Gengar</h2>
+                <p class="type ghost">Ghost / Poison</p>
+                <p>A mischievous Pokémon that lurks in shadows.</p>
+            </article>
+
+            <article class="card">
+                <img src="images/snorlax.png"
+                     srcset="images/snorlax.png 1x, images/snorlax-2x.png 2x"
+                     width="150" height="150" alt="Snorlax">
+                <p class="eyebrow">#143</p>
+                <h2>Snorlax</h2>
+                <p class="type normal">Normal</p>
+                <p>Known for its enormous appetite and frequent naps.</p>
+            </article>
+
+            <article class="card">
+                <img src="images/dragonite.png"
+                     srcset="images/dragonite.png 1x, images/dragonite-2x.png 2x"
+                     width="150" height="150" alt="Dragonite">
+                <p class="eyebrow">#149</p>
+                <h2>Dragonite</h2>
+                <p class="type dragon">Dragon / Flying</p>
+                <p>A powerful dragon capable of flying long distances.</p>
+            </article>
+
+            <article class="card">
+                <img src="images/cyndaquil.png"
+                     srcset="images/cyndaquil.png 1x, images/cyndaquil-2x.png 2x"
+                     width="150" height="150" alt="Cyndaquil">
+                <p class="eyebrow">#155</p>
+                <h2>Cyndaquil</h2>
+                <p class="type fire">Fire</p>
+                <p>Protects itself using flames along its back.</p>
+            </article>
+
+            <article class="card">
+                <img src="images/ampharos.png"
+                     srcset="images/ampharos.png 1x, images/ampharos-2x.png 2x"
+                     width="150" height="150" alt="Ampharos">
+                <p class="eyebrow">#181</p>
+                <h2>Ampharos</h2>
+                <p class="type electric">Electric</p>
+                <p>Produces a bright light from its tail.</p>
+            </article>
+
+            <article class="card">
+                <img src="images/espeon.png"
+                     srcset="images/espeon.png 1x, images/espeon-2x.png 2x"
+                     width="150" height="150" alt="Espeon">
+                <p class="eyebrow">#196</p>
+                <h2>Espeon</h2>
+                <p class="type psychic">Psychic</p>
+                <p>A psychic evolution of Eevee.</p>
+            </article>
+
+            <article class="card">
+                <img src="images/umbreon.png"
+                     srcset="images/umbreon.png 1x, images/umbreon-2x.png 2x"
+                     width="150" height="150" alt="Umbreon">
+                <p class="eyebrow">#197</p>
+                <h2>Umbreon</h2>
+                <p class="type dark">Dark</p>
+                <p>An evolution of Eevee with glowing rings.</p>
+            </article>
+
+            <article class="card">
+                <img src="images/tyranitar.png"
+                     srcset="images/tyranitar.png 1x, images/tyranitar-2x.png 2x"
+                     width="150" height="150" alt="Tyranitar">
+                <p class="eyebrow">#248</p>
+                <h2>Tyranitar</h2>
+                <p class="type rock">Rock / Dark</p>
+                <p>A powerful Pokémon protected by heavy armor.</p>
+            </article>
+
+            <article class="card">
+                <img src="images/treecko.png"
+                     srcset="images/treecko.png 1x, images/treecko-2x.png 2x"
+                     width="150" height="150" alt="Treecko">
+                <p class="eyebrow">#252</p>
+                <h2>Treecko</h2>
+                <p class="type grass">Grass</p>
+                <p>An agile Pokémon capable of climbing trees.</p>
+            </article>
+
+            <article class="card">
+                <img src="images/torchic.png"
+                     srcset="images/torchic.png 1x, images/torchic-2x.png 2x"
+                     width="150" height="150" alt="Torchic">
+                <p class="eyebrow">#255</p>
+                <h2>Torchic</h2>
+                <p class="type fire">Fire</p>
+                <p>A small chick Pokémon with fiery abilities.</p>
+            </article>
+
+            <article class="card">
+                <img src="images/mudkip.png"
+                     srcset="images/mudkip.png 1x, images/mudkip-2x.png 2x"
+                     width="150" height="150" alt="Mudkip">
+                <p class="eyebrow">#258</p>
+                <h2>Mudkip</h2>
+                <p class="type water">Water</p>
+                <p>Uses its head fin to sense its surroundings.</p>
+            </article>
+
+            <article class="card">
+                <img src="images/gardevoir.png"
+                     srcset="images/gardevoir.png 1x, images/gardevoir-2x.png 2x"
+                     width="150" height="150" alt="Gardevoir">
+                <p class="eyebrow">#282</p>
+                <h2>Gardevoir</h2>
+                <p class="type psychic">Psychic / Fairy</p>
+                <p>Uses psychic abilities to protect its trainer.</p>
+            </article>
+
+            <article class="card">
+                <img src="images/metagross.png"
+                     srcset="images/metagross.png 1x, images/metagross-2x.png 2x"
+                     width="150" height="150" alt="Metagross">
+                <p class="eyebrow">#376</p>
+                <h2>Metagross</h2>
+                <p class="type steel">Steel / Psychic</p>
+                <p>Combines immense physical strength with intelligence.</p>
+            </article>
+
+            <article class="card">
+                <img src="images/turtwig.png"
+                     srcset="images/turtwig.png 1x, images/turtwig-2x.png 2x"
+                     width="150" height="150" alt="Turtwig">
+                <p class="eyebrow">#387</p>
+                <h2>Turtwig</h2>
+                <p class="type grass">Grass</p>
+                <p>Has a small plant growing on its head.</p>
+            </article>
+
+            <article class="card">
+                <img src="images/piplup.png"
+                     srcset="images/piplup.png 1x, images/piplup-2x.png 2x"
+                     width="150" height="150" alt="Piplup">
+                <p class="eyebrow">#393</p>
+                <h2>Piplup</h2>
+                <p class="type water">Water</p>
+                <p>A small penguinlike Pokémon.</p>
+            </article>
+
+            <article class="card">
+                <img src="images/lucario.png"
+                     srcset="images/lucario.png 1x, images/lucario-2x.png 2x"
+                     width="150" height="150" alt="Lucario">
+                <p class="eyebrow">#448</p>
+                <h2>Lucario</h2>
+                <p class="type fighting">Fighting / Steel</p>
+                <p>Can sense aura and use powerful fighting techniques.</p>
+            </article>
+
+            <article class="card">
+                <img src="images/garchomp.png"
+                     srcset="images/garchomp.png 1x, images/garchomp-2x.png 2x"
+                     width="150" height="150" alt="Garchomp">
+                <p class="eyebrow">#445</p>
+                <h2>Garchomp</h2>
+                <p class="type dragon">Dragon / Ground</p>
+                <p>A fast and powerful dragon Pokémon.</p>
+            </article>
+
+            <article class="card">
+                <img src="images/rotom.png"
+                     srcset="images/rotom.png 1x, images/rotom-2x.png 2x"
+                     width="150" height="150" alt="Rotom">
+                <p class="eyebrow">#479</p>
+                <h2>Rotom</h2>
+                <p class="type electric">Electric / Ghost</p>
+                <p>Can inhabit and control electronic appliances.</p>
+            </article>
+
+            <article class="card">
+                <img src="images/snivy.png"
+                     srcset="images/snivy.png 1x, images/snivy-2x.png 2x"
+                     width="150" height="150" alt="Snivy">
+                <p class="eyebrow">#495</p>
+                <h2>Snivy</h2>
+                <p class="type grass">Grass</p>
+                <p>A slender Pokémon with a leaf-shaped tail.</p>
+            </article>
+
+            <article class="card">
+                <img src="images/oshawott.png"
+                     srcset="images/oshawott.png 1x, images/oshawott-2x.png 2x"
+                     width="150" height="150" alt="Oshawott">
+                <p class="eyebrow">#501</p>
+                <h2>Oshawott</h2>
+                <p class="type water">Water</p>
+                <p>Uses the shell on its belly during battles.</p>
+            </article>
+
+            <article class="card">
+                <img src="images/zoroark.png"
+                     srcset="images/zoroark.png 1x, images/zoroark-2x.png 2x"
+                     width="150" height="150" alt="Zoroark">
+                <p class="eyebrow">#571</p>
+                <h2>Zoroark</h2>
+                <p class="type dark">Dark</p>
+                <p>Creates illusions to confuse its opponents.</p>
+            </article>
+
+            <article class="card">
+                <img src="images/chandelure.png"
+                     srcset="images/chandelure.png 1x, images/chandelure-2x.png 2x"
+                     width="150" height="150" alt="Chandelure">
+                <p class="eyebrow">#609</p>
+                <h2>Chandelure</h2>
+                <p class="type ghost">Ghost / Fire</p>
+                <p>Resembles a chandelier with ghostly flames.</p>
+            </article>
+
+            <article class="card">
+                <img src="images/hydreigon.png"
+                     srcset="images/hydreigon.png 1x, images/hydreigon-2x.png 2x"
+                     width="150" height="150" alt="Hydreigon">
+                <p class="eyebrow">#635</p>
+                <h2>Hydreigon</h2>
+                <p class="type dark">Dark / Dragon</p>
+                <p>A powerful dragon Pokémon with three heads.</p>
+            </article>
+
+            <article class="card">
+                <img src="images/froakie.png"
+                     srcset="images/froakie.png 1x, images/froakie-2x.png 2x"
+                     width="150" height="150" alt="Froakie">
+                <p class="eyebrow">#656</p>
+                <h2>Froakie</h2>
+                <p class="type water">Water</p>
+                <p>A small frog Pokémon surrounded by protective foam.</p>
+            </article>
+
+            <article class="card">
+                <img src="images/greninja.png"
+                     srcset="images/greninja.png 1x, images/greninja-2x.png 2x"
+                     width="150" height="150" alt="Greninja">
+                <p class="eyebrow">#658</p>
+                <h2>Greninja</h2>
+                <p class="type water">Water / Dark</p>
+                <p>A swift Pokémon with ninja-like combat abilities.</p>
+            </article>
+
+            <article class="card">
+                <img src="images/sylveon.png"
+                     srcset="images/sylveon.png 1x, images/sylveon-2x.png 2x"
+                     width="150" height="150" alt="Sylveon">
+                <p class="eyebrow">#700</p>
+                <h2>Sylveon</h2>
+                <p class="type fairy">Fairy</p>
+                <p>A fairy-type evolution of Eevee with ribbonlike feelers.</p>
+            </article>
+
+            <article class="card">
+                <img src="images/noivern.png"
+                     srcset="images/noivern.png 1x, images/noivern-2x.png 2x"
+                     width="150" height="150" alt="Noivern">
+                <p class="eyebrow">#715</p>
+                <h2>Noivern</h2>
+                <p class="type dragon">Flying / Dragon</p>
+                <p>Uses powerful sound waves to attack.</p>
+            </article>
+
+            <article class="card">
+                <img src="images/rowlet.png"
+                     srcset="images/rowlet.png 1x, images/rowlet-2x.png 2x"
+                     width="150" height="150" alt="Rowlet">
+                <p class="eyebrow">#722</p>
+                <h2>Rowlet</h2>
+                <p class="type grass">Grass / Flying</p>
+                <p>A small owl Pokémon with a leafy bow tie.</p>
+            </article>
+
+            <article class="card">
+                <img src="images/decidueye.png"
+                     srcset="images/decidueye.png 1x, images/decidueye-2x.png 2x"
+                     width="150" height="150" alt="Decidueye">
+                <p class="eyebrow">#724</p>
+                <h2>Decidueye</h2>
+                <p class="type ghost">Grass / Ghost</p>
+                <p>An owl-like archer that fires feather arrows.</p>
+            </article>
+
+            <article class="card">
+                <img src="images/mimikyu.png"
+                     srcset="images/mimikyu.png 1x, images/mimikyu-2x.png 2x"
+                     width="150" height="150" alt="Mimikyu">
+                <p class="eyebrow">#778</p>
+                <h2>Mimikyu</h2>
+                <p class="type ghost">Ghost / Fairy</p>
+                <p>Hides its true appearance beneath a Pikachu disguise.</p>
+            </article>
+
+            <article class="card">
+                <img src="images/grookey.png"
+                     srcset="images/grookey.png 1x, images/grookey-2x.png 2x"
+                     width="150" height="150" alt="Grookey">
+                <p class="eyebrow">#810</p>
+                <h2>Grookey</h2>
+                <p class="type grass">Grass</p>
+                <p>A playful monkey Pokémon that carries a stick.</p>
+            </article>
+
+            <article class="card">
+                <img src="images/corviknight.png"
+                     srcset="images/corviknight.png 1x, images/corviknight-2x.png 2x"
+                     width="150" height="150" alt="Corviknight">
+                <p class="eyebrow">#823</p>
+                <h2>Corviknight</h2>
+                <p class="type steel">Flying / Steel</p>
+                <p>A large raven protected by metallic feathers.</p>
+            </article>
+
+            <article class="card">
+                <img src="images/dragapult.png"
+                     srcset="images/dragapult.png 1x, images/dragapult-2x.png 2x"
+                     width="150" height="150" alt="Dragapult">
+                <p class="eyebrow">#887</p>
+                <h2>Dragapult</h2>
+                <p class="type dragon">Dragon / Ghost</p>
+                <p>A ghostly dragon known for its incredible speed.</p>
+            </article>
+
+            <article class="card">
+                <img src="images/sprigatito.png"
+                     srcset="images/sprigatito.png 1x, images/sprigatito-2x.png 2x"
+                     width="150" height="150" alt="Sprigatito">
+                <p class="eyebrow">#906</p>
+                <h2>Sprigatito</h2>
+                <p class="type grass">Grass</p>
+                <p>A small cat Pokémon with a leaflike facial pattern.</p>
+            </article>
+
+            <article class="card">
+                <img src="images/ceruledge.png"
+                     srcset="images/ceruledge.png 1x, images/ceruledge-2x.png 2x"
+                     width="150" height="150" alt="Ceruledge">
+                <p class="eyebrow">#937</p>
+                <h2>Ceruledge</h2>
+                <p class="type fire">Fire / Ghost</p>
+                <p>An armored Pokémon that fights with flaming blades.</p>
+            </article>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Unofficial Pokémon fan website.</p>
+
+        <p>Pokémon sprites sourced from
+            <a href="https://pokemondb.net/sprites">Pokémon Database</a> and
+            <a href="https://github.com/PokeAPI/sprites">PokéAPI</a>.
+        </p>
+    </footer>
+
+    <script src="pokemon.js"></script>
+
+</body>
+</html>
