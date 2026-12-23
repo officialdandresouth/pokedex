@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>D'Andre's Pokedex</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <a class="brand" href="index.html">POKÉDEX / 001</a>
+
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="pokemon.html">National Dex</a></li>
+                <li><a href="legendary.html">Legendaries</a></li>
+            </ul>
+
+            <button id="color-mode" aria-label="Change color theme">
+                <img src="images/groudon.jpg"
+                     width="50" height="50"
+                     alt="">
+                <span>Click me!</span>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="intro">
+            <h1>Explore the World of Pokémon</h1>
+
+            <p>Discover different Pokémon, their unique abilities,
+            types, and characteristics.</p>
+        </section>
+
+
+        <section class="page-grid">
+
+            <article class="card">
+
+                <img class="home-banner"
+                     src="images/national-banner.png"
+                     srcset="images/national-banner-2x.png 2x"
+                     width="512" height="383"
+                     alt="Mystery Pokémon silhouette with a question mark">
+
+                <h2>National Pokédex</h2>
+                <p>Discover Pokémon from across all nine generations.</p>
+
+                <a href="pokemon.html">Explore the directory</a>
+
+            </article>
+
+            <article class="card">
+
+                <img class="home-banner"
+                     src="images/legendary-banner.png"
+                     srcset="images/legendary-banner-2x.png 2x"
+                     width="960" height="540"
+                     alt="Rayquaza, Deoxys, Groudon and Kyogre battling">
+
+                <h2>Legendary &amp; Mythical</h2>
+                <p>Discover some of the rarest and most powerful Pokémon.</p>
+
+                <a href="legendary.html">Explore rare Pokémon</a>
+
+            </article>
+
+        </section>
+
+    </main>
+
+    <footer>
+        
+        <p>Pokémon sprites sourced from
+            <a href="https://pokemondb.net/sprites">Pokémon Database</a>.
+        </p>
+    </footer>
+
+    <script src="pokemon.js"></script>
+
+</body>
+</html>
